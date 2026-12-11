@@ -1,0 +1,33 @@
+/* Simple blue and white layout. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #222; background: white; line-height: 1.6; }
+header { background: #205a91; color: white; padding: 16px 20px; }
+header h1 { margin: 0 0 10px; font-size: 28px; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+nav a { color: white; }
+a { color: #205a91; }
+a:hover { text-decoration: none; }
+main { max-width: 960px; margin: 24px auto; padding: 0 20px; min-height: 65vh; }
+h2 { color: #205a91; font-size: 24px; }
+h3 { font-size: 19px; margin: 8px 0; }
+.news-list { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.news-item { border-bottom: 1px solid #205a91; padding-bottom: 20px; }
+.news-item img { width: 100%; height: 200px; object-fit: cover; }
+.category { color: #205a91; margin: 8px 0 0; }
+.article-image { width: 100%; max-width: 600px; height: auto; }
+label { display: block; margin-bottom: 5px; }
+input { width: 100%; padding: 9px; margin-bottom: 16px; border: 1px solid #205a91; font: inherit; }
+button { background: #205a91; color: white; border: 1px solid #205a91; padding: 8px 20px; font: inherit; cursor: pointer; }
+button:hover { text-decoration: underline; }
+.login-box { max-width: 360px; margin: 40px auto; border: 1px solid #205a91; padding: 24px; }
+.login-box h2 { margin-top: 0; }
+.search-form { max-width: 500px; margin-bottom: 24px; }
+.logout { margin: 0; }
+.logout button { padding: 0; text-decoration: underline; }
+footer { border-top: 1px solid #205a91; padding: 16px 20px; text-align: center; font-size: 14px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+@media (max-width: 600px) {
+    .news-list { grid-template-columns: 1fr; }
+    nav { gap: 8px 16px; }
+    .login-box { margin: 24px auto; }
+}
