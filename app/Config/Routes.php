@@ -8,3 +8,7 @@ $routes->get('search', 'News::search');
 $routes->get('login', 'Auth::login');
 $routes->post('login', 'Auth::authenticate');
 $routes->post('logout', 'Auth::logout');
+$routes->get('register', 'Auth::register');
+$routes->post('register', 'Auth::createAccount');
+$routes->get('publish', 'News::publish');
+$routes->post('publish', 'News::store');

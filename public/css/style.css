@@ -17,6 +17,9 @@ h3 { font-size: 19px; margin: 8px 0; }
 .article-image { width: 100%; max-width: 600px; height: auto; }
 label { display: block; margin-bottom: 5px; }
 input { width: 100%; padding: 9px; margin-bottom: 16px; border: 1px solid #205a91; font: inherit; }
+select, textarea { width: 100%; padding: 9px; margin-bottom: 16px; border: 1px solid #205a91; font: inherit; background: white; color: #222; }
+textarea { resize: vertical; }
+.publish-form { max-width: 650px; }
 button { background: #205a91; color: white; border: 1px solid #205a91; padding: 8px 20px; font: inherit; cursor: pointer; }
 button:hover { text-decoration: underline; }
 .login-box { max-width: 360px; margin: 40px auto; border: 1px solid #205a91; padding: 24px; }

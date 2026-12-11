@@ -16,6 +16,7 @@
         <a href="<?= site_url('category/world') ?>">Across the World</a>
         <a href="<?= site_url('search') ?>">Search</a>
         <?php if (session()->has('user_id')): ?>
+            <a href="<?= site_url('publish') ?>">Publish News</a>
             <form action="<?= site_url('logout') ?>" method="post" class="logout">
                 <?= csrf_field() ?>
                 <button type="submit">Logout</button>

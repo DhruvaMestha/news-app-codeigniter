@@ -1,5 +1,8 @@
 <?= $this->extend('layout') ?>
 <?= $this->section('content') ?>
+<?php if (session()->getFlashdata('success')): ?>
+    <p role="status"><?= esc(session()->getFlashdata('success')) ?></p>
+<?php endif ?>
 <article>
     <p><?= esc($article['category']) ?> | <?= esc(date('d M Y', strtotime($article['published_at']))) ?></p>
     <h2><?= esc($article['title']) ?></h2>

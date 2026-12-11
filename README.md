@@ -11,7 +11,7 @@ A basic news website using CodeIgniter 4, PHP and MySQL/MariaDB. The pages use p
 - Home page with four sample stories and photographs.
 - Sports, Entertainment and Across the World category pages.
 - Full article pages and keyword search.
-- Login and logout using hashed passwords and sessions.
+- Registration, login and logout using hashed passwords and sessions.
 - CSRF-protected forms, escaped output and database queries through CodeIgniter models.
 
 ## Run on your computer
@@ -28,7 +28,7 @@ Requires PHP 8.2 or later with intl, mbstring and mysqli, Composer, and MySQL/Ma
 
 Demo username is `dhruva` and password is `News@1234`. These are local demonstration credentials. Set a private password before hosting publicly. Running the seeder again preserves existing users and avoids duplicate sample stories.
 
-The public news pages are available to visitors. Logging in displays the username and a logout button.
+The public news pages are available to visitors. Register from the login page using a unique username and a password of at least 8 characters. Logging in displays the username, Publish News link and logout button. Any registered user can publish a story with a title, category, summary, content and one of four existing illustrations. Published stories appear immediately in their category and search results. The home page shows the four latest stories.
 
 ## Code organisation
 
@@ -46,3 +46,4 @@ The four articles are fictional demonstration content. Photos are illustrative.
 - W3Schools CSS navigation — https://www.w3schools.com/css/css_navbar_horizontal.asp
 - CodeIgniter 4 guide — https://codeigniter.com/user_guide/
 - Photo sources are listed in `public/images/SOURCES.md`.
+
