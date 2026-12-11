@@ -8,7 +8,7 @@
 </head>
 <body>
 <header>
-    <h1>News Portal</h1>
+    <h1>NEWS</h1>
     <nav aria-label="Main navigation">
         <a href="<?= site_url('/') ?>">Home</a>
         <a href="<?= site_url('category/sports') ?>">Sports</a>
@@ -32,6 +32,5 @@
     <?php endif ?>
     <?= $this->renderSection('content') ?>
 </main>
-<footer>News Portal | Sample stories for a student project</footer>
 </body>
 </html>
